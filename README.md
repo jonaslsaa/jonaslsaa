@@ -4,9 +4,9 @@
 
 Hi! I’m Jonas, a Full-Stack Developer with a [CS Master’s](https://www.uio.no/studier/program/informatikk-programmering-master/) from the University of Oslo, with experience in LLM inference & training, distributed computing, and backend development.
 
-- ⛏  I’m currently working as a Full-Stack Developer at the University in Oslo.
+- ⛏  I’m currently working as a Backend Engineer at Kahoot!
 <!--- - 💡  I’m currently learning more about Natural Language Processing.] -->
-- 📑  I'm currently writing my thesis on *Automated LSP Server Generation Through Codebase Analysis*
+<!--- - 📑  I'm currently writing my thesis on *Automated LSP Server Generation Through Codebase Analysis* -->
 
 <i>Coding since 2010.</i>
 
