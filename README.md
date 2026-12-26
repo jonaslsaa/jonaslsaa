@@ -4,7 +4,7 @@
 
 Hi! I’m Jonas, a Full-Stack Developer with a [CS Master’s](https://www.uio.no/studier/program/informatikk-programmering-master/) from the University of Oslo, with experience in LLM inference & training, distributed computing, and backend development.
 
-- 💡  I’m currently building [Ablo](https://www.ablo.run/) and [AgentContainer](https://www.agentcontainer.co/).
+- 💡  I’m currently building [Ablo](https://www.ablo.no/).
 - ⛏  also a Backend Engineer at Kahoot!
 <!--- - 💡  I’m currently learning more about Natural Language Processing.] -->
 <!--- - 📑  I'm currently writing my thesis on *Automated LSP Server Generation Through Codebase Analysis* -->
